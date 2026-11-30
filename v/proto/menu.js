@@ -14,7 +14,9 @@
     { key: "neslop", name: "ne-slop-text", href: proj + "/ne-slop-text/", counters: [["page", ru ? "6 страниц" : "6 pages"], ["check", ru ? "26 признаков" : "26 features"]], glow: "200,200,190",
       about: ru ? "Скилл для Claude Code, который уводит текст от того, что модели пишут по умолчанию." : "Claude Code skill that moves a text away from what models write by default." },
     { key: "parking", name: "GdeParkovka", href: proj + "/gdeparkovka/", counters: [["parking", ru ? "367 точек" : "367 points"], ["calendar", ru ? "июль 2026" : "July 2026"]], glow: "170,190,160",
-      about: ru ? "Карта бесплатных парковок в России. Точки добавляют сами водители." : "Map of free parking in Russia. Drivers add the points." }
+      about: ru ? "Карта бесплатных парковок в России. Точки добавляют сами водители." : "Map of free parking in Russia. Drivers add the points." },
+    { key: "snowl", name: "Snowl", href: proj + "/snowl/", counters: [["check", "SSH · VNC · RDP"], ["calendar", ru ? "ноябрь 2026" : "Nov 2026"]], glow: "120,110,200",
+      about: ru ? "SSH-клиент для iPhone и iPad. Ещё VNC и RDP, разовая покупка без подписки." : "SSH client for iPhone and iPad, with VNC and RDP too. One purchase, no subscription." }
   ];
   var tv = game.querySelector(".tv"), cap = game.querySelector("[data-cap]"), counters = game.querySelector("[data-counters]");
   var screens = {};
