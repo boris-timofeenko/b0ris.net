@@ -1,0 +1,102 @@
+/* The inside pages of the disc, on both hosts: the CV, the list, the contacts, a project, its rules, the 404. One room behind
+   all of them, one set of headings, lists, tables and buttons. A page keeps in its own <style> only what it alone has. */
+html { background: #000022; -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; color: #CCEEFF; font: 17px/1.5 Arial, Helvetica, sans-serif; }
+/* the room of the projects menu, dimmed as when a game pauses. A layer of its own and not background-attachment: fixed,
+   which phones ignore: they stretched the room over the whole length of the page */
+body::before { content: ""; position: fixed; z-index: -1; inset: 0; background: linear-gradient(rgba(0,0,30,0.8), rgba(0,0,30,0.8)), url(../proto/menu-room.jpg) center / cover; }
+@media (max-width: 700px) and (orientation: portrait) {
+  body::before { background: linear-gradient(rgba(0,0,30,0.8), rgba(0,0,30,0.8)), url(../proto/menu-room-phone.jpg) center / cover; }
+}
+a { color: #99CCFF; } a:hover { color: #FFFF66; }
+
+.page { max-width: 1040px; margin: 0 auto; padding: 30px 20px 56px; }
+.page > p, .page > .feat, .page > .req, .page > pre, .page > .fig, .page > .status { max-width: 782px; box-sizing: border-box; }
+.page > p { margin: 0 0 1.2em; }
+h1 { margin: 0 0 8px; font: 52px/1 "Arial Black", "Arial Bold", Arial, sans-serif; color: #FFF; text-shadow: 3px 3px 0 #000; overflow-wrap: anywhere; }
+/* section names: the yellow tag of the box */
+h2 { display: inline-block; margin: 36px 0 16px; padding: 4px 12px 3px; background: #FFCC00; color: #000033; font: 17px/1.25 "Arial Black", "Arial Bold", Arial, sans-serif; letter-spacing: 0.04em; text-transform: uppercase; box-shadow: 3px 3px 0 #000; }
+/* the name of a screen, a black bar over the room */
+.title-bar { margin: 0 0 22px; line-height: 0; text-align: center; text-shadow: none; }
+.title-bar img { image-rendering: pixelated; }
+
+/* a project: its 3D card turning slowly, what it is, where to get it */
+.head { display: grid; grid-template-columns: 400px minmax(0, 1fr); gap: 10px 32px; align-items: center; margin: 0 0 26px; }
+.slab { display: block; width: 400px; max-width: 100%; aspect-ratio: 400 / 275; background: 0 0 / 800% 100% no-repeat; }
+.head .slab { animation: turn 2.4s steps(8, jump-none) infinite alternate; }
+@keyframes turn { from { background-position-x: 0%; } to { background-position-x: 100%; } }
+.lead { margin: 0; font-size: 21px; line-height: 1.4; color: #FFFF66; font-weight: bold; }
+.go { margin: 16px 0 0; }
+.go a, .button { display: inline-block; margin: 0 14px 6px 0; padding: 5px 14px; color: #000033; background: #FFFF66; font: 17px "Arial Rounded MT Bold", "Arial Black", Arial, sans-serif; text-decoration: none; box-shadow: 3px 3px 0 #000; }
+.go a:hover, .button:hover { background: #FFFFFF; color: #000033; }
+.go a.src { padding: 5px 0; color: #99CCFF; background: none; box-shadow: none; font: inherit; text-decoration: underline; }
+.go a.src:hover { color: #FFFF66; }
+
+/* lists: the stars of the back of the box */
+.feat { list-style: none; margin: 0 0 1.4em; padding: 0; }
+.feat li { position: relative; padding-left: 26px; margin: 0 0 10px; }
+.feat li::before { content: "\2605"; position: absolute; left: 0; top: 0; color: #FFCC00; }
+
+.page kbd { font: inherit; font-size: 0.9em; color: #000033; background: #CCEEFF; border-radius: 3px; padding: 0 5px; }
+code { font: 0.9em Menlo, Monaco, monospace; color: #FFFF99; }
+pre { margin: 0 0 1.4em; padding: 12px 14px; background: #000; border-left: 4px solid #6699CC; color: #CCEEFF; font: 14px/1.45 Menlo, Monaco, monospace; overflow-x: auto; }
+pre code { font: inherit; color: inherit; }
+
+/* pictures: a blue frame and a hard shadow */
+figure.shot { margin: 8px 0 28px; color: #CCEEFF; font-size: 15px; line-height: 1.4; }
+figure.shot .meta { display: none; }
+figure.shot img { display: block; width: 100%; height: auto; border: 2px solid #6699CC; box-shadow: 6px 6px 0 #000; margin: 0 0 10px; box-sizing: border-box; }
+/* phone screens in a row */
+.phones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 26px; max-width: 782px; margin: 8px 0 20px; }
+
+/* the facts: the white box */
+.req { margin: 8px 0 28px; background: #FFF; color: #000; padding: 14px 16px 12px; font-size: 15px; line-height: 1.35; box-shadow: 6px 6px 0 #000; }
+.req.narrow { max-width: 30em; }
+.req a { color: #003399; }
+.req table { width: 100%; border-collapse: collapse; }
+.req th, .req td { padding: 6px 6px 6px 0; text-align: left; vertical-align: top; border-bottom: 1px solid #CCC; }
+.req thead th { font-size: 13px; border-bottom: 2px solid #000; }
+.req tbody th { font-weight: normal; }
+.req td { font-weight: bold; }
+.req .n { text-align: right; padding-left: 10px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.req p { margin: 10px 0 0; font-size: 13px; color: #333; }
+
+/* the last word on a page */
+.status, .page > .status { margin: 44px 0 0; padding: 12px 16px; background: #000; border-left: 4px solid #FFCC00; color: #FFF; }
+
+/* the rules of an app: one column of text */
+.page.rules { max-width: 782px; }
+.rules h1 { font-size: 40px; line-height: 1.05; }
+.rules h2 { margin: 26px 0 14px; }
+.rules p { margin: 0 0 1.2em; }
+.rules a { overflow-wrap: anywhere; }
+.rules .app { margin: 0 0 4px; color: #FFFF66; font-weight: bold; }
+.rules .date { margin: 0 0 8px; }
+.rules .other { margin: 40px 0 0; padding: 12px 16px; background: #000; border-left: 4px solid #FFCC00; color: #FFF; }
+
+/* all the projects: 3D cards three in a row, each turns under the pointer like the selected item of a PS2 menu */
+.page.list { max-width: 1120px; padding-top: 26px; }
+.cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 18px; }
+.cards li { display: flex; }
+.card { flex: 1; display: flex; flex-direction: column; padding: 4px 16px 20px; color: inherit; text-decoration: none; line-height: 1.45; border: 2px solid transparent; }
+.card:hover, .card:focus { color: inherit; border-color: #6699CC; background: rgba(0,0,51,0.6); outline: none; }
+.card .slab { width: 100%; }
+.card:hover .slab, .card:focus .slab { animation: turn 0.9s steps(8, jump-none) infinite alternate; }
+.card .txt { flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
+.card b { font: 23px/1.1 "Arial Black", "Arial Bold", Arial, sans-serif; color: #FFFFFF; text-shadow: 2px 2px 0 #000; }
+.card:hover b, .card:focus b { color: #FFFF66; }
+.card .what { margin: 8px 0 14px; }
+.card .go { margin: auto 0 0; padding: 4px 12px; color: #000033; background: #FFFF66; font: 15px "Arial Rounded MT Bold", "Arial Black", Arial, sans-serif; box-shadow: 2px 2px 0 #000; }
+
+@media (max-width: 860px) {
+  .head { grid-template-columns: minmax(0, 1fr); } .head .slab { margin: 0 auto; } h1 { font-size: 40px; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .page { padding: 18px 16px 40px; } .lead { font-size: 19px; } h1 { font-size: 34px; } .rules h1 { font-size: 26px; }
+  .req { padding: 12px 12px 10px; font-size: 14px; }
+  pre { font-size: 12px; }
+  .phones { gap: 8px 14px; } .phones figure.shot { font-size: 13px; } .phones figure.shot img { box-shadow: 4px 4px 0 #000; }
+  .cards { grid-template-columns: minmax(0, 1fr); } .card { padding: 0 8px 18px; }
+}
+.phones.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }

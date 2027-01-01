@@ -9,4 +9,9 @@
 [data-page="cv"] .bar [data-nav="cv"], [data-page="projects"] .bar [data-nav="projects"], [data-page="contacts"] .bar [data-nav="contacts"] {
   color: #FFFFFF; border-color: #6699CC; text-decoration: none; pointer-events: none; }
 @media (hover: none), (max-width: 600px) { .bar kbd { display: none; } }
-@media (max-width: 600px) { .bar { gap: 6px 12px; } }
+/* on phones the whole bar in one line: the way back is an arrow */
+@media (max-width: 600px) {
+  .bar { flex-wrap: nowrap; gap: 0 2px; padding: 8px 8px; font-size: 14px; white-space: nowrap; }
+  .bar .esc { min-width: 28px; text-align: center; } .bar .esc span { display: none; } .bar .esc::before { content: "\25C0\FE0E"; }
+}
+@media (max-width: 370px) { .bar { font-size: 12.5px; } }

@@ -5,16 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>CV: Boris Timofeenko</title>
-<link rel="stylesheet" href="../v/disc/disc.css?v=6da0a4ae">
+<meta name="description" content="CV of Boris Timofeenko, Senior SDET and QA Tech Lead.">
+<link rel="icon" href="../favicon.svg?v=83f60797" type="image/svg+xml">
+<link rel="stylesheet" href="../v/disc/disc.css?v=5afd246f">
+<link rel="stylesheet" href="../v/disc/page.css?v=c65b9056">
 <style>
-/* The CV as the back of the box, lying on a grey shelf: dark navy, yellow Arial Black, stars for bullets,
+/* The CV as the back of the box, lying in the same room as everything else: dark navy, yellow Arial Black, stars for bullets,
    screenshots in white frames tilted by hand, the skills on a white box and the barcode. */
-html { background: #E6E6E6; -webkit-text-size-adjust: 100%; }
-body { margin: 0; color: #FFFFFF; font: 17px/1.5 Arial, Helvetica, sans-serif; }
 img { image-rendering: pixelated; }
-.back { max-width: 980px; margin: 36px auto 48px; padding: 40px 40px 28px; box-sizing: border-box; background: #000022; box-shadow: 8px 8px 0 rgba(0,0,0,0.35); }
-a { color: #99CCFF; }
-a:hover { color: #FFFF66; }
+.back { max-width: 980px; margin: 36px auto 48px; padding: 40px 40px 28px; box-sizing: border-box; background: #000022; color: #FFFFFF; box-shadow: 8px 8px 0 rgba(0,0,0,0.55); }
 h1 { margin: 0 0 4px; font: 48px/1.05 "Arial Black", "Arial Bold", Arial, sans-serif; color: #FFCC00; text-shadow: 4px 4px 0 #000; }
 .sub { margin: 0; font-size: 19px; color: #99CCFF; }
 .title { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px 28px; margin: 0 0 28px; }
@@ -22,30 +21,28 @@ h1 { margin: 0 0 4px; font: 48px/1.05 "Arial Black", "Arial Bold", Arial, sans-s
 .pdf { margin: 4px 0 0; text-align: center; font-size: 13px; color: #9999CC; }
 .pdf a { display: block; width: 260px; aspect-ratio: 260 / 58; margin: 0 0 6px; background-repeat: no-repeat; background-size: 100% 200%; background-position: 0 0; font-size: 0; color: transparent; }
 .pdf a:hover, .pdf a:focus { background-position: 0 100%; outline: none; }
+.lead { font-size: inherit; line-height: inherit; color: inherit; font-weight: normal; }
 .lead p { margin: 0 0 0.8em; max-width: 44em; }
 .lead p:first-child { font-size: 20px; line-height: 1.45; }
-/* section names: the yellow tag of the cover */
-h2 { display: inline-block; margin: 56px 0 18px; padding: 4px 12px 3px; background: #FFCC00; color: #000033; font: 17px/1.2 "Arial Black", "Arial Bold", Arial, sans-serif; letter-spacing: 0.04em; text-transform: uppercase; box-shadow: 3px 3px 0 #000; }
+h2 { margin: 56px 0 18px; }
 .job { margin: 0 0 30px; }
 .job h3 { margin: 0; font: bold 21px/1.3 Arial, Helvetica, sans-serif; }
 .job .when { margin: 0 0 10px; color: #99CCFF; }
 .job .when b { color: #FFCC00; font-weight: bold; }
-.feat { list-style: none; margin: 0; padding: 0; }
-.feat li { position: relative; padding-left: 26px; margin: 0 0 10px; max-width: 46em; }
-.feat li::before { content: "\2605"; position: absolute; left: 0; top: 0; color: #FFCC00; }
+.feat { margin: 0; }
+.feat li { max-width: 46em; }
 .feat b { color: #FFFFFF; }
 .plain { margin: 0 0 10px; max-width: 46em; }
 
-.shots { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; margin: 0; padding: 0; list-style: none; }
+.shots { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 26px 18px; margin: 0; padding: 0; list-style: none; }
 .shots a { display: block; color: #FFFF99; text-decoration: none; font-size: 14px; line-height: 1.35; }
 .shots a:hover { color: #FFFFFF; }
-.shots img { display: block; width: 100%; height: auto; aspect-ratio: 220 / 168; object-fit: cover; border: 3px solid #FFFFFF; box-shadow: 3px 3px 0 #000; margin: 0 0 8px; box-sizing: border-box; image-rendering: auto; }
-.shots li:nth-child(1) a { transform: rotate(-3deg); } .shots li:nth-child(2) a { transform: rotate(2deg); } .shots li:nth-child(3) a { transform: rotate(-1.5deg); }
-.shots li:nth-child(4) a { transform: rotate(2.5deg); } .shots li:nth-child(5) a { transform: rotate(-2deg); }
+.shots img { display: block; width: 100%; height: auto;  border: 3px solid #FFFFFF; box-shadow: 3px 3px 0 #000; margin: 0 0 8px; box-sizing: border-box; image-rendering: auto; }
+.shots li:nth-child(5n+1) a { transform: rotate(-3deg); } .shots li:nth-child(5n+2) a { transform: rotate(2deg); } .shots li:nth-child(5n+3) a { transform: rotate(-1.5deg); }
+.shots li:nth-child(5n+4) a { transform: rotate(2.5deg); } .shots li:nth-child(5n) a { transform: rotate(-2deg); }
 .shots b { display: block; margin: 0 0 2px; color: #FFFFFF; font-size: 15px; }
-.more { margin: 20px 0 0; }
 
-.req { background: #FFFFFF; color: #000000; padding: 14px 16px 12px; font-size: 15px; line-height: 1.4; box-shadow: 6px 6px 0 #000; }
+.req { line-height: 1.4; }
 .req h2 { display: block; margin: 0 0 8px; padding: 0 0 3px; background: none; box-shadow: none; color: #000; font: bold 15px/1.2 Arial, Helvetica, sans-serif; letter-spacing: 0; border-bottom: 2px solid #000; }
 .req dl { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 5px 18px; }
 .req dt { font-weight: bold; }
@@ -67,7 +64,7 @@ h2 { display: inline-block; margin: 56px 0 18px; padding: 4px 12px 3px; backgrou
 </head>
 <body data-page="cv">
 <nav class="bar" aria-label="Disc">
-<a href="../" data-back><kbd>Esc</kbd> Main menu</a>
+<a class="esc" href="../" data-back aria-label="Main menu"><kbd>Esc</kbd> <span>Main menu</span></a>
 <span class="gap"></span>
 <a href="../cv/" data-nav="cv">CV</a>
 <a href="../projects/" data-nav="projects">Projects</a>
@@ -79,22 +76,27 @@ h2 { display: inline-block; margin: 56px 0 18px; padding: 4px 12px 3px; backgrou
 <header class="title">
 <div><h1>Boris Timofeenko</h1>
 <p class="sub">Senior SDET and QA Tech Lead. Belgrade, Serbia. Open to relocation.</p></div>
-<p class="pdf"><a href="https://b0ris.net/boris-timofeenko-cv.pdf?v=75dc65d9" style="background-image:url(../v/disc/btn-pdf.gif?v=8a31aa11)">CV as PDF</a>2 pages, 337 KB</p>
+<p class="pdf"><a href="https://b0ris.net/boris-timofeenko-cv.pdf?v=8955c3ee" style="background-image:url(../v/disc/btn-pdf.gif?v=8a31aa11)">CV as PDF</a>2 pages, 339 KB</p>
 </header>
 <div class="lead">
 <p>At SOLmate, a regulated fintech in South Africa with about 100k users, I lead 3 QA engineers and sign off releases. Before that I spent four years testing flight bookings at Typeable, and before QA I wrote frontend code.</p>
 <p>My guess is that manual testing will be partly automated too, with the most routine checks going to an AI testing agent. Junior manual QA will probably disappear, and the people who stay will be the ones who can drive AI tools to keep the same quality and go faster.</p>
-<p>In the evenings I build small tools with Claude Code; they are on <a href="../projects/">the projects screen</a>. I write the spec and test what the agent builds on real hardware and data. I could test the MiniDV capture tool only on my own camcorder.</p>
+<p>In the evenings I build apps and games with Claude Code; they are on <a href="../projects/">the projects screen</a>. Bolt, Snowl and Do Not Tumble Dry are in the App Store. I write the spec and test what the agent builds on real hardware and data. I could test the MiniDV capture tool only on my own camcorder.</p>
 </div>
 
 <h2>Also on this disc</h2>
 <ul class="shots">
-<li><a href="https://projects.b0ris.net/bolt/"><img src="../v/proto/box-bolt.png?v=ef36fe5a" width="220" height="168" alt=""><b>Bolt</b>A fast photo viewer for macOS. It flips photos faster than Preview, Quick Look, XnView MP and ApolloOne.</a></li>
-<li><a href="https://projects.b0ris.net/uvcdv-capture/"><img src="../v/proto/box-uvcdv.png?v=8b09dde6" width="220" height="173" alt=""><b>uvcdv-capture</b>Captures MiniDV tapes over USB on a Mac that has no FireWire.</a></li>
-<li><a href="https://projects.b0ris.net/ne-slop-text/"><img src="../v/disc/box-neslop.png?v=d8a3974d" width="220" height="156" alt=""><b>ne-slop-text</b>A Claude Code skill that moves a text away from what models write by default.</a></li>
-<li><a href="https://projects.b0ris.net/gdeparkovka/"><img src="../v/proto/box-parking.png?v=a443a7dc" width="220" height="162" alt=""><b>GdeParkovka</b>A map of free parking in Russia. Drivers add the points.</a></li>
+<li><a href="https://projects.b0ris.net/bolt/"><img src="../v/disc/shot-bolt.webp?v=1788438a" width="330" height="240" alt=""><b>Bolt</b>A fast photo viewer for macOS.</a></li>
+<li><a href="https://projects.b0ris.net/snowl/"><img src="../v/disc/shot-snowl.webp?v=344ce6d0" width="330" height="240" alt=""><b>Snowl</b>An SSH client for iPhone and iPad, with VNC and RDP.</a></li>
+<li><a href="https://projects.b0ris.net/do-not-tumble-dry/"><img src="../v/disc/shot-laundry.webp?v=4f17ba4a" width="330" height="240" alt=""><b>Do Not Tumble Dry</b>An iPhone game: you turn the phone like a steering wheel and it counts the turns.</a></li>
+<li><a href="https://projects.b0ris.net/plain-scanner/"><img src="../v/disc/shot-scanner.webp?v=bc8a3a8f" width="330" height="240" alt=""><b>Plain Scanner</b>A document scanner for iPhone, free and without an account.</a></li>
+<li><a href="https://projects.b0ris.net/local-qwen4/"><img src="../v/disc/shot-qwen4.webp?v=7de0b4ba" width="330" height="240" alt=""><b>Qwen4 on a 16&nbsp;GB Mac</b>A local coding agent on a MacBook Air, with the model read from the SSD.</a></li>
+<li><a href="https://projects.b0ris.net/uvcdv-capture/"><img src="../v/disc/shot-uvcdv.webp?v=f4cb4a3a" width="330" height="240" alt=""><b>uvcdv-capture</b>Captures MiniDV tapes over USB on a Mac that has no FireWire.</a></li>
+<li><a href="https://projects.b0ris.net/gdeparkovka/"><img src="../v/disc/shot-parking.webp?v=9a81fc13" width="330" height="240" alt=""><b>GdeParkovka</b>A map of free parking in Russia. Drivers add the spots.</a></li>
+<li><a href="https://projects.b0ris.net/belgrade-2026/"><img src="../v/disc/shot-belgrade.webp?v=c29b4938" width="330" height="240" alt=""><b>Belgrade 2026</b>A point-and-click quest about moving from Omsk to Belgrade. Not released yet.</a></li>
+<li><a href="https://projects.b0ris.net/tundra/"><img src="../v/disc/shot-tundra.webp?v=6e33c93b" width="330" height="240" alt=""><b>Tundra</b>An offline music player for Apple Watch. You drop files on it from a browser.</a></li>
+<li><a href="https://projects.b0ris.net/ne-slop-text/"><img src="../v/disc/shot-neslop.webp?v=e22678d8" width="330" height="240" alt=""><b>ne-slop-text</b>A Claude Code skill for texts that don&rsquo;t read as if a model wrote them.</a></li>
 </ul>
-<p class="more"><a href="../projects/">All four on the projects screen &#9654;</a></p>
 
 <h2>Experience</h2>
 <div class="job">
@@ -102,9 +104,9 @@ h2 { display: inline-block; margin: 56px 0 18px; padding: 4px 12px 3px; backgrou
 <p class="when"><b>Nov 2025 to now.</b> Remote, Johannesburg, South Africa</p>
 <p class="plain">SOLmate offers eWallets and money transfers to the underbanked and is regulated by the FSCA.</p>
 <ul class="feat">
-<li>Our automation was moving slowly until management pushed us to speed up. We used AI to automate the test cases already in Kiwi TCMS, most of them inherited from the team before us. We now have about <b>450</b> end-to-end scenarios for the Flutter app and two AI agents, covering <b>65%</b> of the regression plan. With the dev team we built the Flutter tests on Patrol with a Gherkin layer, and flaky tests dropped from about 20% to about <b>5%</b>. A regression run now takes <b>4 hours</b> instead of 2 days, and releases went from every three weeks to every week and a half.</li>
-<li>I also test the AI support agent and the WhatsApp onboarding agent for prompt injection and data leaks. On the very first prototype of the onboarding agent, the model blocked people a month or so over 18, because a neural net doesn&rsquo;t always know what today&rsquo;s date is. Someone who has just turned 18 must be able to register, so I wrote a test that fails on exactly that.</li>
-<li>Two of the engineers I lead were manual testers; in five months they moved to automation. An AI agent now checks low-risk Jira tickets, picked by a &ldquo;blast radius&rdquo; field, under QA supervision. It replaced about 5 to 10 manual ticket checks per release.</li>
+<li>Our automation was moving slowly until management pushed us to speed up. We used AI to automate the test cases already in Kiwi TCMS, most of them inherited from the team before us. About <b>690</b> test cases of the Flutter app are automated now, two AI agents have tests of their own, and <b>75%</b> of the regression plan is covered. With the dev team we built the Flutter tests on Patrol with a Gherkin layer; they run in parallel in Firebase Test Lab, a full pass takes 25 to 30 minutes, and flaky tests dropped from about 20% to about <b>3%</b>. Regression now takes <b>4 hours</b> instead of 2 days, and releases went from every three weeks to every week and a half.</li>
+<li>I also test the AI support agent and the WhatsApp onboarding agent for prompt injection, data leaks and consent under POPIA, the South African privacy law. Another model grades the answers. On the very first prototype of the onboarding agent, the model blocked people a month or so over 18, because a neural net doesn&rsquo;t always know what today&rsquo;s date is. Someone who has just turned 18 must be able to register, so I wrote a test that fails on exactly that.</li>
+<li>Two of the engineers I lead were manual testers; in five months they moved to automation. An AI agent now checks low-risk Jira tickets, picked by a &ldquo;blast radius&rdquo; field, under QA supervision. It replaces about 20 to 30 manual ticket checks per release.</li>
 </ul>
 </div>
 <div class="job">
@@ -112,7 +114,7 @@ h2 { display: inline-block; margin: 56px 0 18px; padding: 4px 12px 3px; backgrou
 <p class="when"><b>Sep 2021 to Aug 2025.</b> Remote, Montenegro</p>
 <p class="plain">At Typeable I worked on B2B flight and hotel booking with Amadeus GDS and NDC carriers.</p>
 <ul class="feat">
-<li>I grew automated coverage of the core booking product from about 80 to about <b>550</b> cases, in Selenium and later Playwright, and full regression went from two days of manual work to a same-day run.</li>
+<li>I grew automated coverage of the core booking product from about 80 to about <b>550</b> cases, in Selenium and later Playwright, and full regression went from two days of manual work to a same-day run. The cases cover fare search, booking, ticketing, seats, refunds and exchanges.</li>
 <li>New NDC carriers and the ConnexPay payment integration I tested by hand before they went live. For a new Montenegrin local-listings product I built the regression suite from scratch in Playwright and JavaScript, for a one-week release cycle.</li>
 <li>When I was promoted to senior in 2022, I took over test automation on two products and started test code review in the team.</li>
 </ul>
@@ -146,11 +148,12 @@ h2 { display: inline-block; margin: 56px 0 18px; padding: 4px 12px 3px; backgrou
 <section class="req" style="margin-top:56px">
 <h2>Skills</h2>
 <dl>
-<dt>Test automation</dt><dd>Playwright (TypeScript, JavaScript), Patrol (Flutter), REST API testing, Cucumber/Gherkin, PyTest, Selenium, Appium, Postman</dd>
-<dt>AI and LLM quality</dt><dd>Agent testing, LLM evaluation, LLM-as-a-judge, tool-call checks, prompt injection, red-teaming, PII leakage, OpenAI and Anthropic APIs</dd>
-<dt>Engineering</dt><dd>TypeScript, JavaScript, Python, Dart, SQL, Bash; GitHub Actions, GitLab CI, Docker, Kubernetes, Firebase Test Lab, BrowserStack</dd>
+<dt>Test automation</dt><dd>Playwright (TypeScript, JavaScript), Patrol (Flutter), end-to-end and REST API testing, Cucumber/Gherkin, PyTest, Selenium, Appium, Postman</dd>
+<dt>AI and LLM quality</dt><dd>Agent testing, LLM evaluation, LLM-as-a-judge, tool-call checks, prompt injection, red-teaming, PII leakage, consent and privacy testing, OpenAI and Anthropic APIs, LangChain</dd>
+<dt>Engineering</dt><dd>TypeScript, JavaScript, Python, Dart, SQL, Bash; CI/CD, GitHub Actions, GitLab CI, Docker, Kubernetes, Firebase Test Lab, BrowserStack</dd>
 <dt>Performance</dt><dd>k6, JMeter, Lighthouse, Grafana, Sentry, Elasticsearch, Kibana</dd>
-<dt>Domains</dt><dd>Fintech and payments, card issuing, KYC, AML, POPIA; B2B travel, GDS, NDC</dd>
+<dt>QA leadership</dt><dd>Test strategy, risk-based testing, release management, mentoring, people management</dd>
+<dt>Domains</dt><dd>Fintech and payments, card issuing, reconciliation, KYC, AML, POPIA; B2B travel, GDS, NDC</dd>
 </dl>
 </section>
 

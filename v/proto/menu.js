@@ -18,6 +18,12 @@
     { key: "snowl", name: "Snowl", href: proj + "/snowl/", counters: [["check", "SSH · VNC · RDP"], ["calendar", ru ? "ноябрь 2026" : "Nov 2026"]], glow: "120,110,200",
       about: ru ? "SSH-клиент для iPhone и iPad. Ещё VNC и RDP, разовая покупка без подписки." : "SSH client for iPhone and iPad, with VNC and RDP too. One purchase, no subscription." }
   ];
+  // the disc writes its projects into the page (projects.py, {{medallions}}); the list above is for the old variants
+  var keyed = [].slice.call(game.querySelectorAll("[data-key]"));
+  if (keyed.length) levels = keyed.map(function (el) {
+    var d = el.dataset;
+    return { key: d.key, name: d.title, href: el.href, about: d.what, cap: d.caption, glow: d.light, counters: [] };
+  });
   var tv = game.querySelector(".tv"), cap = game.querySelector("[data-cap]"), counters = game.querySelector("[data-counters]");
   var screens = {};
   tv.querySelectorAll("[data-ch]").forEach(function (el) { screens[el.getAttribute("data-ch")] = el; });
@@ -42,14 +48,14 @@
     var L = levels[i];
     noise(220);
     Object.keys(screens).forEach(function (k) { screens[k].hidden = k !== L.key; });
-    cap.src = up + "v/proto/cap-" + L.key + ".gif";
-    cap.alt = screens[L.key].getAttribute("aria-label") || L.key;
+    cap.src = L.cap || up + "v/proto/cap-" + L.key + ".gif";
+    cap.alt = L.name || L.key;
     if (counters) counters.innerHTML = L.counters.map(function (c) {
       return '<span><img src="' + up + 'v/proto/icon-' + c[0] + '.gif" width="32" height="32" alt="">' + c[1] + "</span>";
     }).join("");
     tv.href = L.href;
     // the fullscreen menu also says what the project is, in the scene and, on phones, under it
-    document.querySelectorAll("[data-about]").forEach(function (el) { el.textContent = L.about; });
+    document.querySelectorAll("[data-about]").forEach(function (el) { el.innerHTML = L.about; });
     document.querySelectorAll("[data-name]").forEach(function (el) { el.textContent = L.name; });
     document.querySelectorAll("[data-open]").forEach(function (el) { el.href = L.href; });
     if (L.glow) game.style.setProperty("--glow", L.glow);

@@ -5,36 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>All projects: b0ris.net</title>
-<link rel="stylesheet" href="../v/disc/disc.css?v=6da0a4ae">
-<style>
-/* All projects as a PS2 menu list: the room of the projects menu behind, dimmed as when a game pauses, and a card
-   per project rendered in 3D (tools/proto/cards3d.py) that turns under the pointer, like the selected item did. */
-html { background: #000022; -webkit-text-size-adjust: 100%; }
-body { margin: 0; min-height: 100vh; color: #CCEEFF; font: 17px/1.45 Arial, Helvetica, sans-serif;
-  background: linear-gradient(rgba(0,0,30,0.74), rgba(0,0,30,0.74)), #000022 url(../v/proto/menu-room.jpg?v=ae94d8cd) center / cover fixed; }
-[data-page="list"] .bar [data-nav="projects"] { border-color: #6699CC; }
-.list { max-width: 900px; margin: 0 auto; padding: 26px 16px 48px; }
-.list h1 { margin: 0 0 14px; line-height: 0; text-align: center; }
-.list h1 img { image-rendering: pixelated; }
-.cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-.card { display: grid; grid-template-columns: 400px minmax(0, 1fr); align-items: center; gap: 4px 22px; padding: 0 16px 0 0; color: inherit; text-decoration: none; border: 2px solid transparent; }
-.card:hover, .card:focus { border-color: #6699CC; background: rgba(0,0,51,0.6); outline: none; }
-.slab { display: block; width: 400px; max-width: 100%; aspect-ratio: 400 / 275; background-repeat: no-repeat; background-size: 800% 100%; background-position: 0 0; }
-.card:hover .slab, .card:focus .slab { animation: turn 0.9s steps(8, jump-none) infinite alternate; }
-@keyframes turn { from { background-position-x: 0%; } to { background-position-x: 100%; } }
-.card b { display: block; font: 27px/1.1 "Arial Black", "Arial Bold", Arial, sans-serif; color: #FFFFFF; text-shadow: 2px 2px 0 #000; }
-.card:hover b, .card:focus b { color: #FFFF66; }
-.card .what { display: block; margin: 8px 0 14px; }
-.card .go { display: inline-block; padding: 4px 12px; color: #000033; background: #FFFF66; font: 15px "Arial Rounded MT Bold", "Arial Black", Arial, sans-serif; box-shadow: 2px 2px 0 #000; }
-@media (max-width: 760px) {
-  .card { grid-template-columns: minmax(0, 1fr); padding: 0 12px 16px; }
-  .slab { margin: 0 auto; }
-}
-</style>
+<meta name="description" content="The projects of Boris Timofeenko: apps for the iPhone, iPad and Mac, two games, a tape capture tool, a parking map, a skill for Claude Code.">
+<link rel="icon" href="../favicon.svg?v=83f60797" type="image/svg+xml">
+<link rel="stylesheet" href="../v/disc/disc.css?v=5afd246f">
+<link rel="stylesheet" href="../v/disc/page.css?v=c65b9056">
 </head>
 <body data-page="list">
 <nav class="bar" aria-label="Disc">
-<a href="../" data-back><kbd>Esc</kbd> Main menu</a>
+<a class="esc" href="../" data-back aria-label="Main menu"><kbd>Esc</kbd> <span>Main menu</span></a>
 <span class="gap"></span>
 <a href="../cv/" data-nav="cv">CV</a>
 <a href="../projects/" data-nav="projects">Projects</a>
@@ -42,16 +20,19 @@ body { margin: 0; min-height: 100vh; color: #CCEEFF; font: 17px/1.45 Arial, Helv
 <a href="../ru/list/" hreflang="ru" lang="ru">Русский</a>
 </nav>
 
-<main class="list">
-<h1><img src="../v/disc/title-projects.gif?v=b816a4cb" width="173" height="30" alt="Projects"></h1>
+<main class="page list">
+<h1 class="title-bar"><img src="../v/disc/title-projects.gif?v=b816a4cb" width="173" height="30" alt="Projects"></h1>
 <ul class="cards">
-<li><a class="card" href="https://projects.b0ris.net/uvcdv-capture/"><span class="slab" style="background-image:url(../v/disc/card-uvcdv.webp?v=923b9edc)" role="img" aria-label="The uvcdv-capture window on a card"></span><span><b>uvcdv-capture</b><span class="what">Captures MiniDV tapes over USB on a Mac that has no FireWire.</span><span class="go">Open &#9654;</span></span></a></li>
-<li><a class="card" href="https://projects.b0ris.net/bolt/"><span class="slab" style="background-image:url(../v/disc/card-bolt.webp?v=8e894f54)" role="img" aria-label="Bolt showing one of my photos on a card"></span><span><b>Bolt</b><span class="what">A fast photo viewer for macOS.</span><span class="go">Open &#9654;</span></span></a></li>
-<li><a class="card" href="https://projects.b0ris.net/ne-slop-text/"><span class="slab" style="background-image:url(../v/disc/card-neslop.webp?v=f66e1dba)" role="img" aria-label="The ne-slop-text blind test on a card"></span><span><b>ne-slop-text</b><span class="what">A Claude Code skill that moves a text away from what models write by default.</span><span class="go">Open &#9654;</span></span></a></li>
-<li><a class="card" href="https://projects.b0ris.net/gdeparkovka/"><span class="slab" style="background-image:url(../v/disc/card-parking.webp?v=9e7ed07d)" role="img" aria-label="The GdeParkovka map on a card"></span><span><b>GdeParkovka</b><span class="what">A map of free parking in Russia. Drivers add the points.</span><span class="go">Open &#9654;</span></span></a></li>
-<li><a class="card" href="https://projects.b0ris.net/snowl/"><span class="slab" style="background-image:url(../v/disc/card-snowl.webp?v=2be66acd)" role="img" aria-label="The Snowl icon, a snowy owl, on a card"></span><span><b>Snowl</b><span class="what">An SSH client for iPhone and iPad.</span><span class="go">Open &#9654;</span></span></a></li>
-<li><a class="card" href="https://projects.b0ris.net/local-qwen4/"><span class="slab" style="background-image:url(../v/disc/card-qwen4.webp?v=e53ad16a)" role="img" aria-label="Claude Sonnet 5 and Qwen4-35B-A3B on the Arena coding leaderboard, on a card"></span><span><b>Qwen4 on a 16&nbsp;GB Mac</b><span class="what">A local coding agent on a MacBook Air, with the model read from the SSD. A fork that installs it from Homebrew.</span><span class="go">Open &#9654;</span></span></a></li>
-<li><a class="card" href="https://projects.b0ris.net/tundra/"><span class="slab" style="background-image:url(../v/disc/card-tundra.webp?v=76b5f3bf)" role="img" aria-label="The Tundra icon, a white dog in headphones, on a card"></span><span><b>Tundra</b><span class="what">An offline music player for Apple Watch. You drop files on it from a browser.</span><span class="go">Open &#9654;</span></span></a></li>
+<li><a class="card" href="https://projects.b0ris.net/bolt/"><span class="slab" style="background-image:url(../v/disc/card-bolt.webp?v=8e894f54)" role="img" aria-label="Bolt showing one of my photos"></span><span class="txt"><b>Bolt</b><span class="what">A fast photo viewer for macOS.</span><span class="go">Open &#9654;</span></span></a></li>
+<li><a class="card" href="https://projects.b0ris.net/snowl/"><span class="slab" style="background-image:url(../v/disc/card-snowl.webp?v=2be66acd)" role="img" aria-label="The Snowl icon, a snowy owl"></span><span class="txt"><b>Snowl</b><span class="what">An SSH client for iPhone and iPad, with VNC and RDP.</span><span class="go">Open &#9654;</span></span></a></li>
+<li><a class="card" href="https://projects.b0ris.net/do-not-tumble-dry/"><span class="slab" style="background-image:url(../v/disc/card-laundry.webp?v=9248b006)" role="img" aria-label="A striped sock in the washing machine of the game"></span><span class="txt"><b>Do Not Tumble Dry</b><span class="what">An iPhone game: you turn the phone like a steering wheel and it counts the turns.</span><span class="go">Open &#9654;</span></span></a></li>
+<li><a class="card" href="https://projects.b0ris.net/plain-scanner/"><span class="slab" style="background-image:url(../v/disc/card-scanner.webp?v=df63da46)" role="img" aria-label="A crumpled receipt straightened by Plain Scanner"></span><span class="txt"><b>Plain Scanner</b><span class="what">A document scanner for iPhone, free and without an account.</span><span class="go">Open &#9654;</span></span></a></li>
+<li><a class="card" href="https://projects.b0ris.net/local-qwen4/"><span class="slab" style="background-image:url(../v/disc/card-qwen4.webp?v=e53ad16a)" role="img" aria-label="Claude Sonnet 5 and Qwen4-35B-A3B on the Arena coding leaderboard"></span><span class="txt"><b>Qwen4 on a 16&nbsp;GB Mac</b><span class="what">A local coding agent on a MacBook Air, with the model read from the SSD.</span><span class="go">Open &#9654;</span></span></a></li>
+<li><a class="card" href="https://projects.b0ris.net/uvcdv-capture/"><span class="slab" style="background-image:url(../v/disc/card-uvcdv.webp?v=923b9edc)" role="img" aria-label="The uvcdv-capture window"></span><span class="txt"><b>uvcdv-capture</b><span class="what">Captures MiniDV tapes over USB on a Mac that has no FireWire.</span><span class="go">Open &#9654;</span></span></a></li>
+<li><a class="card" href="https://projects.b0ris.net/gdeparkovka/"><span class="slab" style="background-image:url(../v/disc/card-parking.webp?v=9e7ed07d)" role="img" aria-label="The GdeParkovka map"></span><span class="txt"><b>GdeParkovka</b><span class="what">A map of free parking in Russia. Drivers add the spots.</span><span class="go">Open &#9654;</span></span></a></li>
+<li><a class="card" href="https://projects.b0ris.net/belgrade-2026/"><span class="slab" style="background-image:url(../v/disc/card-belgrade.webp?v=2d9aec03)" role="img" aria-label="The hero of the quest looks at his phone"></span><span class="txt"><b>Belgrade 2026</b><span class="what">A point-and-click quest about moving from Omsk to Belgrade. Not released yet.</span><span class="go">Open &#9654;</span></span></a></li>
+<li><a class="card" href="https://projects.b0ris.net/tundra/"><span class="slab" style="background-image:url(../v/disc/card-tundra.webp?v=4909ecbe)" role="img" aria-label="The Tundra icon, a white dog in headphones"></span><span class="txt"><b>Tundra</b><span class="what">An offline music player for Apple Watch. You drop files on it from a browser.</span><span class="go">Open &#9654;</span></span></a></li>
+<li><a class="card" href="https://projects.b0ris.net/ne-slop-text/"><span class="slab" style="background-image:url(../v/disc/card-neslop.webp?v=f66e1dba)" role="img" aria-label="The ne-slop-text blind test"></span><span class="txt"><b>ne-slop-text</b><span class="what">A Claude Code skill for texts that don&rsquo;t read as if a model wrote them.</span><span class="go">Open &#9654;</span></span></a></li>
 </ul>
 </main>
 <script src="../v/disc/disc.js?v=6a7d03bd"></script>
